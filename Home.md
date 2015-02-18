@@ -8,6 +8,8 @@ This repository is forked from the upstream [mod_gnutls](https://mod.gnutls.org/
 
 * [`doc`](https://github.com/airtower-luna/mod_gnutls/tree/doc) Small fixes to the documentation, based on the upstream master branch.
 
+* [`from-nmav`](https://github.com/airtower-luna/mod_gnutls/tree/from-nmav) contains improvements for private key loading pulled from [Nikos Mavrogiannopoulos' repository](https://github.com/nmav/mod_gnutls), using newer GnuTLS APIs (since 3.1.3). The patch is based on upstream master from February 2014 and doesn't merge cleanly on current master. To be integrated or salvaged later.
+
 ### Old Branches ###
 
 * [`proxy-segfault-fix`](https://github.com/airtower-luna/mod_gnutls/tree/proxy-segfault-fix) contains bug fixes that allow using mod_gnutls as a reverse proxy and TLS endpoint for client connections. Upstream claims support, but it is broken.
