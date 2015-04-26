@@ -12,7 +12,7 @@ Major changes relative to upstream are listed below. If you want to see every de
 
 * Support for TLS connections to back end servers when operating as a reverse proxy. X.509 authentication only at the moment.
 
-* [Improvements for private key loading](https://github.com/airtower-luna/mod_gnutls/commit/031acac9c6541034777f8917633164b51f6bd10a) pulled from [Nikos Mavrogiannopoulos' repository](https://github.com/nmav/mod_gnutls), using newer GnuTLS API (since 3.1.3).
+* [Improvements for private key loading](https://github.com/airtower-luna/mod_gnutls/commit/031acac9c6541034777f8917633164b51f6bd10a) including **PKCS #11 support** for X.509 keys and certificates pulled from [Nikos Mavrogiannopoulos' repository](https://github.com/nmav/mod_gnutls), using newer GnuTLS API (since 3.1.3).
 
 ### Documentation ###
 
