@@ -2,4 +2,4 @@ This this is my developer copy of the [mod_gnutls](https://mod.gnutls.org/) repo
 
 ### Documentation ###
 
-The module documentation is in the source tree under [`docs/mod_gnutls_manual.md`](https://github.com/airtower-luna/mod_gnutls/blob/master/docs/mod_gnutls_manual.mdwn). For [installation](https://github.com/airtower-luna/mod_gnutls/blob/master/README) and [testing](https://github.com/airtower-luna/mod_gnutls/blob/master/test/README.md) there are README files.
+The module documentation is in the source tree under [`doc/mod_gnutls_manual.md`](https://github.com/airtower-luna/mod_gnutls/blob/master/doc/mod_gnutls_manual.md). For [installation](https://github.com/airtower-luna/mod_gnutls/blob/master/README) and [testing](https://github.com/airtower-luna/mod_gnutls/blob/master/test/README.md) there are README files.
