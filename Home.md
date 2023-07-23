@@ -1,4 +1,4 @@
-This this is my developer copy of the [mod_gnutls](https://mod.gnutls.org/) repository at `https://mod.gnutls.org/git/mod_gnutls`. New stuff usually ends up here first while I'm working on it, but new releases are pushed to both repositories alike. Patches are welcome!
+This is my developer copy of the [mod_gnutls](https://mod.gnutls.org/) repository at `https://mod.gnutls.org/git/mod_gnutls`. New stuff usually ends up here first while I'm working on it, but new releases are pushed to both repositories alike. Patches are welcome!
 
 ### Documentation ###
 
